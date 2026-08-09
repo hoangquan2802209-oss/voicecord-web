@@ -1,0 +1,40 @@
+{
+    "admin_user": "ciarawmin",
+    "admin_pass": "Hoangquan@2009",
+    "users": {
+        "cia": {
+            "salt": "fad0755fa8b5bc0b2fd32f288c3c0285",
+            "hash": "b89778f4331701e00d3b8a74f2d6c2e5768e9a627e3e3f1f2dccf22aa162154b"
+        },
+        "c\u1ec9aaa": {
+            "salt": "9d9663f1d2a4d796f799359286f09094",
+            "hash": "b557f602cf2d42637e11af80428b2cbd4ddb4a951365c9fc49c4a4e5ad367671"
+        },
+        "ciaaa": {
+            "salt": "1040e50e9e623c2a1fa8bdb8318d795e",
+            "hash": "626950b088e635fe6f4ce4e52acd7e3bad5e61954b088ed8ceda22ffb758d86c"
+        },
+        "quan": {
+            "salt": "e7ec172351a5fa4132bb319a99e7f264",
+            "hash": "c232ae775bf708de52beeab847faeb18b645724e97de6db8174bb9db73a3c0de"
+        }
+    },
+    "sessions": {
+        "412f960e-94ca-4780-90c2-26e0b47c0045": {
+            "username": "cia",
+            "role": "user"
+        },
+        "89840479-7026-4c54-8229-c0772b1a0972": {
+            "username": "c\u1ec9aaa",
+            "role": "user"
+        },
+        "70d82559-990f-4327-99d4-1b247e0660f3": {
+            "username": "c\u1ec9aaa",
+            "role": "user"
+        },
+        "ee017a60-06b2-41b7-bf13-95516af6f2b3": {
+            "username": "quan",
+            "role": "user"
+        }
+    }
+}
